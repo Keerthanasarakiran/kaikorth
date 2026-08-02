@@ -1,0 +1,80 @@
+{
+  "zones": [
+    {
+      "lat": 9.7055,
+      "lng": 76.684,
+      "radius": 0.025,
+      "severity": "high",
+      "location": "Pala"
+    },
+    {
+      "lat": 9.6872,
+      "lng": 76.7709,
+      "radius": 0.028,
+      "severity": "high",
+      "location": "Erattupetta"
+    },
+    {
+      "lat": 9.6679,
+      "lng": 76.7892,
+      "radius": 0.022,
+      "severity": "high",
+      "location": "Poonjar"
+    },
+    {
+      "lat": 9.5365,
+      "lng": 76.8756,
+      "radius": 0.03,
+      "severity": "high",
+      "location": "Koottickal"
+    },
+    {
+      "lat": 9.5421,
+      "lng": 76.8767,
+      "radius": 0.026,
+      "severity": "high",
+      "location": "Mundakkayam"
+    },
+    {
+      "lat": 9.3907,
+      "lng": 76.7953,
+      "radius": 0.024,
+      "severity": "high",
+      "location": "Ranni"
+    },
+    {
+      "lat": 9.4942,
+      "lng": 76.7501,
+      "radius": 0.028,
+      "severity": "high",
+      "location": "Manimala"
+    },
+    {
+      "lat": 9.548,
+      "lng": 76.7733,
+      "radius": 0.025,
+      "severity": "high",
+      "location": "Kanjirapally"
+    },
+    {
+      "lat": 9.596,
+      "lng": 76.4305,
+      "radius": 0.032,
+      "severity": "high",
+      "location": "Kumarakom"
+    },
+    {
+      "lat": 9.7489,
+      "lng": 76.3945,
+      "radius": 0.02,
+      "severity": "high",
+      "location": "Vaikom"
+    }
+  ],
+  "detection_time": "2026-08-02T18:01:32.480592",
+  "satellite": "Sentinel-1 SAR",
+  "resolution": "10m",
+  "threshold": "-15 dB",
+  "district": "Kottayam",
+  "last_updated": "2026-08-02T18:01:32.480592"
+}

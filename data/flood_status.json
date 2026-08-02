@@ -1,0 +1,70 @@
+{
+  "timestamp": "2026-08-02T18:01:32.610192",
+  "total_places": 13,
+  "flooded": 10,
+  "near_flood": 0,
+  "safe": 3,
+  "flooded_list": [
+    {
+      "name": "Pala",
+      "lat": 9.7055,
+      "lng": 76.684,
+      "type": "town"
+    },
+    {
+      "name": "Erattupetta",
+      "lat": 9.6872,
+      "lng": 76.7709,
+      "type": "town"
+    },
+    {
+      "name": "Poonjar",
+      "lat": 9.6679,
+      "lng": 76.7892,
+      "type": "town"
+    },
+    {
+      "name": "Koottickal",
+      "lat": 9.5365,
+      "lng": 76.8756,
+      "type": "village"
+    },
+    {
+      "name": "Mundakkayam",
+      "lat": 9.5421,
+      "lng": 76.8767,
+      "type": "town"
+    },
+    {
+      "name": "Ranni",
+      "lat": 9.3907,
+      "lng": 76.7953,
+      "type": "town"
+    },
+    {
+      "name": "Manimala",
+      "lat": 9.4942,
+      "lng": 76.7501,
+      "type": "village"
+    },
+    {
+      "name": "Kanjirapally",
+      "lat": 9.548,
+      "lng": 76.7733,
+      "type": "town"
+    },
+    {
+      "name": "Kumarakom",
+      "lat": 9.596,
+      "lng": 76.4305,
+      "type": "village"
+    },
+    {
+      "name": "Vaikom",
+      "lat": 9.7489,
+      "lng": 76.3945,
+      "type": "town"
+    }
+  ],
+  "near_flood_list": []
+}
